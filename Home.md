@@ -3,7 +3,7 @@ Welcome to the **Teacher Tracker** wiki!
 
 We present **Teacher Tracker**, an innovative solution to enhance the organization of a teacher. It is an essential tool for education environment, cause of his simplicity and his versatility, making easier the life of teachers.
 
-Make your own schedules for each subject, and Teacher Tracker will show you your day schedule automatically without you having to worry about anything more.
+Make your own schedules for each subject, and the app will show you your day schedule automatically without you having to worry about anything more.
 
 Add new tasks you need to file for each day, and attach notes to make it clear.
 
